@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: #333;
+}
+
+
+header {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 70px 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+
+header h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+header p {
+    opacity: 0.9;
+    margin-top: 10px;
+}
+
+
+.perfil {
+    width: 210px;
+    border-radius: 50%;
+    margin-top: 25px;
+    border: 6px solid rgb(255, 255, 255);
+    transition: 0.4s;
+}
+
+.perfil:hover {
+    transform: scale(1.05);
+}
+
+
+nav {
+    background: rgba(0,0,0,0.85);
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin: 0 25px;
+    font-weight: bold;
+    font-size: 18px;
+    position: relative;
+}
+
+
+nav a::after {
+    content: '';
+    width: 0%;
+    height: 3px;
+    background: #00ffd5;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+
+section {
+    max-width: 1100px;
+    margin: 50px auto;
+    background: rgb(163, 163, 165);
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+
+h2 {
+    margin-bottom: 20px;
+    border-left: 8px solid #024108;
+    padding-left: 12px;
+}
+
+
+.imagens-sobre {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.imagens-sobre img {
+    width: 100%;
+    max-width: 320px;
+    border-radius: 14px;
+    transition: 0.4s;
+}
+
+.imagens-sobre img:hover {
+    transform: scale(1.05);
+}
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 25px;
+}
+
+
+.card-img {
+    height: 260px; 
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: 0.4s;
+    background: black;
+}
+
+.card-img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.card-img p {
+    position: absolute;
+    bottom: 0;
+    margin: 0;
+    width: 100%;
+    padding: 12px;
+    color: white;
+    font-weight: bold;
+    background: linear-gradient(to top, rgba(0,0,0,0.95), transparent);
+}
+
+
+footer {
+    margin-top: 60px;
+    background: #0f2027;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
